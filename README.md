@@ -2,7 +2,7 @@
 
 ### Estudante de ADS | Foco em Engenharia de Dados 
 
-Sou estudante do 5º semestre de Análise e Desenvolvimento de Sistemas no IFSP, apaixonado por transformar dados brutos em informações confiáveis para tomada de decisão. Tenho experiência prática com qualidade de dados e busco constantemente otimizar processos através de pipelines e arquiteturas modernas de dados.
+Graduado em Análise e Desenvolvimento de Sistemas no IFSP, apaixonado por transformar dados brutos em informações confiáveis para tomada de decisão. Tenho experiência prática com qualidade de dados e busco constantemente otimizar processos através de pipelines e arquiteturas modernas de dados.
 
 ---
 
